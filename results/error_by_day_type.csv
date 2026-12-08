@@ -1,0 +1,4 @@
+,Baseline (last week),Baseline (yesterday),SARIMA,LightGBM,LSTM
+Weekday,221.1,155.4,113.5,84.1,80.9
+Weekend,213.6,175.2,159.3,81.9,78.4
+Holiday,226.8,183.9,119.2,93.5,116.9

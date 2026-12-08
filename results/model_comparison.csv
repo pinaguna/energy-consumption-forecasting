@@ -1,0 +1,6 @@
+Model,MAE,RMSE,MAPE,R2,MAE improvement vs baseline (%)
+Baseline (last week),219.14,283.74,10.8,0.39,-35.46
+Baseline (yesterday),161.78,215.76,8.11,0.65,0.0
+SARIMA,126.54,165.57,6.34,0.79,21.78
+LightGBM,83.76,118.08,4.01,0.89,48.22
+LSTM,81.28,114.87,3.92,0.9,49.76

@@ -1,10 +1,11 @@
-pandas
-numpy
-matplotlib
-seaborn
-scikit-learn
-statsmodels
-lightgbm
-xgboost
-holidays
-torch
+# Python 3.13. Install with:
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+# (the extra index gives the smaller CPU-only build of PyTorch)
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
+statsmodels==0.15.0
+lightgbm==4.7.0
+holidays==0.110
+torch==2.15.0
