@@ -1,7 +1,7 @@
-"""Exploratory data analysis: statistics and figures for the report.
+"""Data analysis: statistics and figures for the report.
 
-Run:  .venv\\Scripts\\python.exe src\\eda.py
-Figures go to figures/eda/, numbers to results/eda_summary.txt
+Run:  .venv\\Scripts\\python.exe src\\data_analysis.py
+Figures go to figures/data_analysis/, numbers to results/data_analysis_summary.txt
 """
 import holidays
 import matplotlib
@@ -16,7 +16,7 @@ from statsmodels.tsa.stattools import adfuller
 
 from preprocess import ROOT, load_series
 
-FIG_DIR = ROOT / "figures" / "eda"
+FIG_DIR = ROOT / "figures" / "data_analysis"
 RES_DIR = ROOT / "results"
 FIG_DIR.mkdir(parents=True, exist_ok=True)
 RES_DIR.mkdir(parents=True, exist_ok=True)
@@ -88,7 +88,7 @@ adf = adfuller(s.values, maxlag=48, autolag=None, result_object=False)
 log(f"ADF statistic: {adf[0]:.2f}, p-value: {adf[1]:.4g}, 1% critical value: {adf[4]['1%']:.2f}")
 log("-> stationary (reject unit root)" if adf[1] < 0.05 else "-> non-stationary")
 
-(RES_DIR / "eda_summary.txt").write_text("\n".join(lines), encoding="utf-8")
+(RES_DIR / "data_analysis_summary.txt").write_text("\n".join(lines), encoding="utf-8")
 
 # ---------------------------------------------------------------- figures
 # 1) whole series: daily mean + 30-day rolling mean
