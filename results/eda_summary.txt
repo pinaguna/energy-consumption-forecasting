@@ -1,0 +1,32 @@
+=== Descriptive statistics (MW) ===
+count    121296.0
+mean       2037.8
+std         393.4
+min         982.0
+25%        1749.0
+50%        2009.0
+75%        2279.0
+max        3746.0
+skewness: 0.524   kurtosis: 0.254
+period: 2004-10-01 01:00:00 -> 2018-08-03 00:00:00  (121296 hours)
+IQR outliers (1.5*IQR rule): 1535 hours (1.27%)
+
+=== Mean consumption by hour of day ===
+lowest hour: 4:00 (1644 MW), highest hour: 19:00 (2258 MW)
+
+=== Mean consumption by day of week ===
+Mon: 2101, Tue: 2147, Wed: 2146, Thu: 2136, Fri: 2085, Sat: 1856, Sun: 1794
+weekend is 14.0% lower than weekdays
+
+=== Mean consumption by month ===
+Jan: 2218, Feb: 2177, Mar: 1974, Apr: 1792, May: 1848, Jun: 2129, Jul: 2239, Aug: 2264, Sep: 1963, Oct: 1834, Nov: 1923, Dec: 2104
+
+=== Holiday effect (daily mean, weekdays only) ===
+holiday weekdays: 1942 MW, normal weekdays: 2130 MW (8.8% lower)
+
+=== Yearly mean ===
+2005: 2142, 2006: 2096, 2007: 2178, 2008: 2114, 2009: 1965, 2010: 2027, 2011: 1989, 2012: 1982, 2013: 1989, 2014: 2012, 2015: 1990, 2016: 2029, 2017: 1974
+
+=== Augmented Dickey-Fuller test (hourly series) ===
+ADF statistic: -30.36, p-value: 0, 1% critical value: -3.43
+-> stationary (reject unit root)
